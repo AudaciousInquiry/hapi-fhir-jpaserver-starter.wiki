@@ -9,7 +9,7 @@
     -hibernate.dialect=org.hibernate.dialect.MySQL5InnoDBDialect  
 5. After updating the properties build the war using mvn clean install -DskipTests. We are skipping tests here as the tests 
    are configured to use the internal derby DB.
-6. Deploy the war in tomcat.
-7. You should be able to see the deployed war here: {EC2 instance URL}:8080/hapi-fhir-jpaserver/
+6. Rename the war to ROOT.war and deploy it in tomcat. Change tomcat port to 80 in server.xml.
+7. You should be able to see the deployed war here: {EC2 instance URL}
  
 
